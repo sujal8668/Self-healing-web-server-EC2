@@ -20,8 +20,6 @@ Modern web applications require continuous monitoring and automated recovery mec
 
 This project demonstrates a **Self-Healing Web Server Architecture** hosted on AWS. The solution automatically detects Nginx service failures, generates CloudWatch alarms, sends email notifications, and restores the service using AWS Lambda and Systems Manager (SSM) without requiring manual intervention.
 
-The project simulates a real-world DevOps workflow commonly used in production environments for infrastructure monitoring, incident management, and automated remediation.
-
 ---
 
 # 🎯 Project Overview
@@ -40,11 +38,9 @@ The objective of this project is to build a monitoring and recovery system capab
 
 # 🏗️ Architecture Diagram
 
-> Add your architecture image below.
-
-```markdown
-![Architecture Diagram](architecture/architecture-diagram.png)
-```
+<p align="center">
+  <img src="screenshots/architecture.png" width="900">
+</p>
 
 ### Architecture Flow
 
@@ -95,6 +91,106 @@ SNS Topic
 | Amazon SNS          | Email notifications        |
 | AWS Lambda          | Automated remediation      |
 | AWS Systems Manager | Remote command execution   |
+
+---
+
+# 📸 Project Screenshots
+
+## 🚀 Infrastructure Setup
+
+<table>
+<tr>
+<td align="center">
+<img src="screenshots/EC2-instance-running.png" width="500"><br>
+<b>EC2 Instance Running</b>
+</td>
+
+<td align="center">
+<img src="screenshots/ngnix-running.png" width="500"><br>
+<b>Nginx Web Server Running</b>
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 Monitoring Setup
+
+<table>
+<tr>
+<td align="center">
+<img src="screenshots/cloudwatch-logs.png" width="500"><br>
+<b>CloudWatch Logs</b>
+</td>
+
+<td align="center">
+<img src="screenshots/Metric .png" width="500"><br>
+<b>Metric Filter Configuration</b>
+</td>
+</tr>
+</table>
+
+---
+
+## 🚨 Alarm Configuration
+
+<table>
+<tr>
+<td align="center">
+<img src="screenshots/Alarms.png" width="500"><br>
+<b>CloudWatch Alarms</b>
+</td>
+
+<td align="center">
+<img src="screenshots/Alarm-state.png" width="500"><br>
+<b>Alarm State Triggered</b>
+</td>
+</tr>
+</table>
+
+---
+
+## 📧 Notifications
+
+<table>
+<tr>
+<td align="center">
+<img src="screenshots/SNS.png" width="500"><br>
+<b>SNS Topic Configuration</b>
+</td>
+
+<td align="center">
+<img src="screenshots/Mail.png" width="500"><br>
+<b>Email Alert Received</b>
+</td>
+</tr>
+</table>
+
+---
+
+## ⚡ Automation & Self-Healing
+
+<table>
+<tr>
+<td align="center">
+<img src="screenshots/Lambda test.png" width="500"><br>
+<b>Lambda Function Execution</b>
+</td>
+
+<td align="center">
+<img src="screenshots/dashboard.png" width="500"><br>
+<b>CloudWatch Dashboard</b>
+</td>
+</tr>
+</table>
+
+---
+
+## 🔄 Workflow Diagram
+
+<p align="center">
+  <img src="screenshots/flowchart.png" width="1000">
+</p>
 
 ---
 
@@ -358,94 +454,6 @@ Expected:
 
 ```text
 active (running)
-```
-
----
-
-# 📸 Project Screenshots
-
-## EC2 Instance Running
-
-```markdown
-![EC2](screenshots/01-ec2-instance.png)
-```
-
-## Nginx Running
-
-```markdown
-![Nginx](screenshots/02-nginx-running.png)
-```
-
-## CloudWatch Logs
-
-```markdown
-![Logs](screenshots/03-cloudwatch-logs.png)
-```
-
-## Metric Filter
-
-```markdown
-![Metric Filter](screenshots/04-metric-filter.png)
-```
-
-## Custom Metric
-
-```markdown
-![Custom Metric](screenshots/05-custom-metric.png)
-```
-
-## CloudWatch Alarm
-
-```markdown
-![Alarm](screenshots/06-cloudwatch-alarm.png)
-```
-
-## SNS Email Alert
-
-```markdown
-![SNS Email](screenshots/07-sns-email-alert.png)
-```
-
-## Lambda Function
-
-```markdown
-![Lambda](screenshots/08-lambda-function.png)
-```
-
-## Self-Healing Success
-
-```markdown
-![Self Healing](screenshots/09-self-healing-success.png)
-```
-
----
-
-# 📂 Repository Structure
-
-```text
-Self-healing-web-server-EC2/
-│
-├── README.md
-│
-├── lambda/
-│   └── lambda_function.py
-│
-├── cloudwatch-agent/
-│   └── amazon-cloudwatch-agent.json
-│
-├── architecture/
-│   └── architecture-diagram.png
-│
-└── screenshots/
-    ├── 01-ec2-instance.png
-    ├── 02-nginx-running.png
-    ├── 03-cloudwatch-logs.png
-    ├── 04-metric-filter.png
-    ├── 05-custom-metric.png
-    ├── 06-cloudwatch-alarm.png
-    ├── 07-sns-email-alert.png
-    ├── 08-lambda-function.png
-    └── 09-self-healing-success.png
 ```
 
 ---
